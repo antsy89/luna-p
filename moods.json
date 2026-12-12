@@ -1,0 +1,19 @@
+{
+ "version": "v1",
+ "cell": 96,
+ "cols": 8,
+ "moods": {
+  "neutral": [
+   0,
+   0
+  ],
+  "alert": [
+   96,
+   0
+  ],
+  "blink": [
+   192,
+   0
+  ]
+ }
+}
