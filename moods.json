@@ -1,5 +1,5 @@
 {
- "version": "v1",
+ "version": "v2",
  "cell": 96,
  "cols": 8,
  "moods": {
@@ -11,9 +11,189 @@
    96,
    0
   ],
-  "blink": [
+  "angry": [
    192,
    0
+  ],
+  "asleep": [
+   288,
+   0
+  ],
+  "awestruck": [
+   384,
+   0
+  ],
+  "blink": [
+   480,
+   0
+  ],
+  "calling": [
+   576,
+   0
+  ],
+  "celebrating": [
+   672,
+   0
+  ],
+  "content": [
+   0,
+   96
+  ],
+  "crying": [
+   96,
+   96
+  ],
+  "curious": [
+   192,
+   96
+  ],
+  "determined": [
+   288,
+   96
+  ],
+  "disappointed": [
+   384,
+   96
+  ],
+  "disapproving": [
+   480,
+   96
+  ],
+  "dizzy": [
+   576,
+   96
+  ],
+  "encouraging": [
+   672,
+   96
+  ],
+  "exasperated": [
+   0,
+   192
+  ],
+  "excited": [
+   96,
+   192
+  ],
+  "flustered": [
+   192,
+   192
+  ],
+  "fond": [
+   288,
+   192
+  ],
+  "glance-left": [
+   384,
+   192
+  ],
+  "glance-right": [
+   480,
+   192
+  ],
+  "glitch": [
+   576,
+   192
+  ],
+  "happy": [
+   672,
+   192
+  ],
+  "humming": [
+   0,
+   288
+  ],
+  "hurt": [
+   96,
+   288
+  ],
+  "listening": [
+   192,
+   288
+  ],
+  "loading": [
+   288,
+   288
+  ],
+  "looking-up": [
+   384,
+   288
+  ],
+  "nervous": [
+   480,
+   288
+  ],
+  "pouting": [
+   576,
+   288
+  ],
+  "proud": [
+   672,
+   288
+  ],
+  "reading": [
+   0,
+   384
+  ],
+  "relieved": [
+   96,
+   384
+  ],
+  "sad": [
+   192,
+   384
+  ],
+  "scanning": [
+   288,
+   384
+  ],
+  "scared": [
+   384,
+   384
+  ],
+  "shocked": [
+   480,
+   384
+  ],
+  "sigh": [
+   576,
+   384
+  ],
+  "skeptical": [
+   672,
+   384
+  ],
+  "sleepy": [
+   0,
+   480
+  ],
+  "smug": [
+   96,
+   480
+  ],
+  "stern": [
+   192,
+   480
+  ],
+  "thinking": [
+   288,
+   480
+  ],
+  "touched": [
+   384,
+   480
+  ],
+  "waiting": [
+   480,
+   480
+  ],
+  "wink": [
+   576,
+   480
+  ],
+  "worried": [
+   672,
+   480
   ]
  }
 }
